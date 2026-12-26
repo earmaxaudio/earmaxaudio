@@ -26,7 +26,7 @@ Earmax Audio focuses on headphone upgrade cables and audiophile audio wiring. We
 | 平台 / Platform | 说明 / Note |
 | --- | --- |
 | 天猫 Tmall | [earmax音曼仕专卖店](https://earmaxyms.tmall.com) / Visit our Tmall store |
-| 速卖通 AliExpress | 搜索 **Earmax Audio** 店铺 / Search for **Earmax Audio** |
+| 速卖通 AliExpress | **Earmax Store**（搜索店铺名） / Search for **Earmax Store** |
 
 ## 服务与支持 / Support
 
